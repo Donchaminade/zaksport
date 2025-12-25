@@ -1,0 +1,6 @@
+
+{
+  "name": "Zakari Sport",
+  "description": "An e-commerce application for Zakari Sport, allowing users to browse products, add them to a cart, and place orders via WhatsApp. Includes an admin panel to add new products.",
+  "requestFramePermissions": []
+}
